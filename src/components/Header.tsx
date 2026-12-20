@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Phone, MapPin, UtensilsCrossed } from 'lucide-react';
-import { PHONES, BRANCHES } from '@/data/menu';
+import { PHONES } from '@/data/menu';
 import type { MenuCategory } from '@/data/menu';
 
 type Props = { categories: MenuCategory[] };
